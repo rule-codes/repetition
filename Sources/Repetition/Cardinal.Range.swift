@@ -6,9 +6,9 @@ extension Cardinal.Range {
         var end = start
         var count = Cardinal.zero
         while permitsAnother(after: count), let next = advance(end) {
-            guard count.rawValue != UInt.max else { throw .countOverflow }
+            guard count != .max else { throw .countOverflow }
             end = next
-            count = Cardinal(count.rawValue + 1)
+            count += .one
         }
         guard contains(count) else { throw .insufficient(actual: count) }
         return end
