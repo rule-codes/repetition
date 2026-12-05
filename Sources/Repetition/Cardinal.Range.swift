@@ -5,7 +5,7 @@ extension Cardinal.Range {
         guard bounds != .empty else { throw .emptyBounds }
         var end = start
         var count = Cardinal.zero
-        while permitsAnother(after: count), let next = advance(end) {
+        while continues(after: count), let next = advance(end) {
             guard count.rawValue != UInt.max else { throw .countOverflow }
             end = next
             count = Cardinal(count.rawValue + 1)
