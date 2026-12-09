@@ -1,6 +1,6 @@
 # repetition
 
-Use this package when you need to apply a step a bounded number of times, such as matching a quantified pattern over positions in input. Pair the bounds with the repeated thing in `Repetition<Bounds, Operation>`, and find where a repetition ends with `Cardinal.Range.end(from:advance:)`. The bounds themselves come from `Cardinal.Range` in swift-cardinal.
+Use this package when you need to apply a step a bounded number of times, such as matching a quantified pattern over positions in input. Pair the bounds with the repeated thing in `Repetition<Bounds, Operation>`, and find where a repetition ends with `Cardinal.Range.end(from:advance:)`. The bounds themselves come from `Cardinal.Range` in cardinal.
 
 ## Laws
 
