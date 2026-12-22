@@ -9,3 +9,5 @@ extension Repetition where Operation: ~Copyable {
         case countOverflow
     }
 }
+
+extension Repetition.Error: Swift.Hashable where Bounds: Swift.Hashable, Operation: Swift.Hashable {}

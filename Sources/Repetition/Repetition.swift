@@ -9,3 +9,7 @@ public struct Repetition<Bounds, Operation: ~Copyable>: ~Copyable {
 }
 
 extension Repetition: Copyable where Operation: Copyable {}
+
+extension Repetition: Swift.Sendable where Bounds: Swift.Sendable, Operation: Swift.Sendable {}
+extension Repetition: Swift.Equatable where Bounds: Swift.Equatable, Operation: Swift.Equatable {}
+extension Repetition: Swift.Hashable where Bounds: Swift.Hashable, Operation: Swift.Hashable {}
